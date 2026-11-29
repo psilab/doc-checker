@@ -862,9 +862,9 @@
         "TotalAvailableUnit": 78,
         "MaxOccupancy": 78,
         "UnitCount": 82,
-        "ReservationCount": 1,
-        "PersonCount": 1,
-        "LockCount": 8,
+        "ReservationCount": 2,
+        "PersonCount": 9,
+        "LockCount": null,
         "InSeason": true,
         "IsBlocked": false,
         "IsWalkin": false
@@ -1726,5 +1726,5 @@
     },
     "TimebaseMaxHours": 0
   },
-  "fetchedAt": "2026-11-29T05:45:33.195Z"
+  "fetchedAt": "2026-11-29T06:01:04.410Z"
 }
