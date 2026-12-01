@@ -2,12 +2,8 @@
   "property": "camp_waipu_cove",
   "categoryId": 6,
   "api": "https://bookingsap.newbook.cloud/online/generated_api_files/93f32891c166cce22b7f15a48ed17d80.php?",
-  "fetchedAt": "2026-11-30T23:45:47.754Z",
+  "fetchedAt": "2026-12-01T00:02:36.422Z",
   "days": [
-    {
-      "date": "2026-11-30",
-      "available": false
-    },
     {
       "date": "2026-12-01",
       "available": true
@@ -1346,6 +1342,126 @@
     },
     {
       "date": "2027-10-31",
+      "available": true
+    },
+    {
+      "date": "2027-11-01",
+      "available": true
+    },
+    {
+      "date": "2027-11-02",
+      "available": true
+    },
+    {
+      "date": "2027-11-03",
+      "available": true
+    },
+    {
+      "date": "2027-11-04",
+      "available": true
+    },
+    {
+      "date": "2027-11-05",
+      "available": true
+    },
+    {
+      "date": "2027-11-06",
+      "available": true
+    },
+    {
+      "date": "2027-11-07",
+      "available": true
+    },
+    {
+      "date": "2027-11-08",
+      "available": true
+    },
+    {
+      "date": "2027-11-09",
+      "available": true
+    },
+    {
+      "date": "2027-11-10",
+      "available": true
+    },
+    {
+      "date": "2027-11-11",
+      "available": true
+    },
+    {
+      "date": "2027-11-12",
+      "available": true
+    },
+    {
+      "date": "2027-11-13",
+      "available": true
+    },
+    {
+      "date": "2027-11-14",
+      "available": true
+    },
+    {
+      "date": "2027-11-15",
+      "available": true
+    },
+    {
+      "date": "2027-11-16",
+      "available": true
+    },
+    {
+      "date": "2027-11-17",
+      "available": true
+    },
+    {
+      "date": "2027-11-18",
+      "available": true
+    },
+    {
+      "date": "2027-11-19",
+      "available": true
+    },
+    {
+      "date": "2027-11-20",
+      "available": true
+    },
+    {
+      "date": "2027-11-21",
+      "available": true
+    },
+    {
+      "date": "2027-11-22",
+      "available": true
+    },
+    {
+      "date": "2027-11-23",
+      "available": true
+    },
+    {
+      "date": "2027-11-24",
+      "available": true
+    },
+    {
+      "date": "2027-11-25",
+      "available": true
+    },
+    {
+      "date": "2027-11-26",
+      "available": true
+    },
+    {
+      "date": "2027-11-27",
+      "available": true
+    },
+    {
+      "date": "2027-11-28",
+      "available": true
+    },
+    {
+      "date": "2027-11-29",
+      "available": true
+    },
+    {
+      "date": "2027-11-30",
       "available": true
     }
   ]
