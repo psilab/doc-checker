@@ -101,13 +101,13 @@
       },
       "2026-12-05T00:00:00": {
         "Date": "2026-12-05",
-        "IsAvailable": false,
-        "TotalAvailable": 0,
+        "IsAvailable": true,
+        "TotalAvailable": 7,
         "TotalAvailableUnit": 64,
         "MaxOccupancy": 78,
         "UnitCount": 82,
         "ReservationCount": 16,
-        "PersonCount": 78,
+        "PersonCount": 71,
         "LockCount": null,
         "InSeason": true,
         "IsBlocked": false,
@@ -1726,5 +1726,5 @@
     },
     "TimebaseMaxHours": 0
   },
-  "fetchedAt": "2026-12-01T02:01:03.479Z"
+  "fetchedAt": "2026-12-01T02:15:38.956Z"
 }
