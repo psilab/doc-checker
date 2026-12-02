@@ -1,7 +1,7 @@
 {
   "productId": 220233,
   "maxCapacity": 290,
-  "fetchedAt": "2026-12-02T21:17:36.031Z",
+  "fetchedAt": "2026-12-02T21:47:53.399Z",
   "days": [
     {
       "date": "2026-12-02",
@@ -9,7 +9,7 @@
     },
     {
       "date": "2026-12-03",
-      "capacity": 46
+      "capacity": 44
     },
     {
       "date": "2026-12-04",
@@ -41,11 +41,11 @@
     },
     {
       "date": "2026-12-11",
-      "capacity": 3
+      "capacity": 5
     },
     {
       "date": "2026-12-12",
-      "capacity": 2
+      "capacity": 4
     },
     {
       "date": "2026-12-13",
