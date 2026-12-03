@@ -47,7 +47,7 @@
         "Date": "2026-12-03",
         "IsAvailable": true,
         "TotalAvailable": 7,
-        "TotalAvailableUnit": 64,
+        "TotalAvailableUnit": 63,
         "MaxOccupancy": 78,
         "UnitCount": 82,
         "ReservationCount": 16,
@@ -1726,5 +1726,5 @@
     },
     "TimebaseMaxHours": 0
   },
-  "fetchedAt": "2026-12-03T04:45:45.497Z"
+  "fetchedAt": "2026-12-03T05:01:09.333Z"
 }
