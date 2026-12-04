@@ -1,7 +1,7 @@
 {
   "FacilityId": 2502,
-  "StartDate": "2026-12-03",
-  "EndDate": "2027-04-01",
+  "StartDate": "2026-12-04",
+  "EndDate": "2027-04-02",
   "Facility": {
     "FacilityId": 2502,
     "Name": "Peach Cove Hut",
@@ -43,20 +43,6 @@
       "StrFutureBookingEndDate": "2028-06-04 00:00:00"
     },
     "Dates": {
-      "2026-12-03T00:00:00": {
-        "Date": "2026-12-03",
-        "IsAvailable": false,
-        "TotalAvailable": 0,
-        "TotalAvailableUnit": 7,
-        "MaxOccupancy": 8,
-        "UnitCount": 8,
-        "ReservationCount": 1,
-        "PersonCount": 8,
-        "LockCount": null,
-        "InSeason": true,
-        "IsBlocked": false,
-        "IsWalkin": false
-      },
       "2026-12-04T00:00:00": {
         "Date": "2026-12-04",
         "IsAvailable": false,
@@ -1722,9 +1708,23 @@
         "InSeason": true,
         "IsBlocked": false,
         "IsWalkin": false
+      },
+      "2027-04-02T00:00:00": {
+        "Date": "2027-04-02",
+        "IsAvailable": true,
+        "TotalAvailable": 1,
+        "TotalAvailableUnit": 6,
+        "MaxOccupancy": 8,
+        "UnitCount": 8,
+        "ReservationCount": 2,
+        "PersonCount": 7,
+        "LockCount": null,
+        "InSeason": true,
+        "IsBlocked": false,
+        "IsWalkin": false
       }
     },
     "TimebaseMaxHours": 0
   },
-  "fetchedAt": "2026-12-03T23:45:34.924Z"
+  "fetchedAt": "2026-12-04T00:01:06.421Z"
 }
