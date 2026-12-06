@@ -2,7 +2,7 @@
   "property": "camp_waipu_cove",
   "categoryId": 6,
   "api": "https://bookingsap.newbook.cloud/online/generated_api_files/93f32891c166cce22b7f15a48ed17d80.php?",
-  "fetchedAt": "2026-12-06T20:32:07.856Z",
+  "fetchedAt": "2026-12-06T20:47:08.950Z",
   "days": [
     {
       "date": "2026-12-06",
@@ -170,15 +170,15 @@
     },
     {
       "date": "2027-01-16",
-      "available": false
+      "available": true
     },
     {
       "date": "2027-01-17",
-      "available": false
+      "available": true
     },
     {
       "date": "2027-01-18",
-      "available": false
+      "available": true
     },
     {
       "date": "2027-01-19",
