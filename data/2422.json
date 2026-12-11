@@ -1,7 +1,7 @@
 {
   "FacilityId": 2422,
-  "StartDate": "2026-12-10",
-  "EndDate": "2027-04-08",
+  "StartDate": "2026-12-11",
+  "EndDate": "2027-04-09",
   "Facility": {
     "FacilityId": 2422,
     "Name": "Pinnacles Hut (Kauaeranga Kauri Trail) Coromandel",
@@ -43,29 +43,15 @@
       "StrFutureBookingEndDate": "2028-06-11 00:00:00"
     },
     "Dates": {
-      "2026-12-10T00:00:00": {
-        "Date": "2026-12-10",
-        "IsAvailable": true,
-        "TotalAvailable": 17,
-        "TotalAvailableUnit": 66,
-        "MaxOccupancy": 78,
-        "UnitCount": 82,
-        "ReservationCount": 14,
-        "PersonCount": 61,
-        "LockCount": null,
-        "InSeason": true,
-        "IsBlocked": false,
-        "IsWalkin": false
-      },
       "2026-12-11T00:00:00": {
         "Date": "2026-12-11",
         "IsAvailable": true,
-        "TotalAvailable": 3,
-        "TotalAvailableUnit": 54,
+        "TotalAvailable": 5,
+        "TotalAvailableUnit": 55,
         "MaxOccupancy": 78,
         "UnitCount": 82,
-        "ReservationCount": 26,
-        "PersonCount": 75,
+        "ReservationCount": 25,
+        "PersonCount": 73,
         "LockCount": null,
         "InSeason": true,
         "IsBlocked": false,
@@ -326,13 +312,13 @@
       "2026-12-30T00:00:00": {
         "Date": "2026-12-30",
         "IsAvailable": true,
-        "TotalAvailable": 21,
-        "TotalAvailableUnit": 55,
+        "TotalAvailable": 13,
+        "TotalAvailableUnit": 53,
         "MaxOccupancy": 78,
         "UnitCount": 82,
         "ReservationCount": 25,
         "PersonCount": 57,
-        "LockCount": null,
+        "LockCount": 8,
         "InSeason": true,
         "IsBlocked": false,
         "IsWalkin": false
@@ -509,7 +495,7 @@
         "Date": "2027-01-12",
         "IsAvailable": true,
         "TotalAvailable": 76,
-        "TotalAvailableUnit": 79,
+        "TotalAvailableUnit": 78,
         "MaxOccupancy": 78,
         "UnitCount": 82,
         "ReservationCount": 1,
@@ -942,12 +928,12 @@
       "2027-02-12T00:00:00": {
         "Date": "2027-02-12",
         "IsAvailable": true,
-        "TotalAvailable": 67,
-        "TotalAvailableUnit": 77,
+        "TotalAvailable": 65,
+        "TotalAvailableUnit": 76,
         "MaxOccupancy": 78,
         "UnitCount": 82,
-        "ReservationCount": 3,
-        "PersonCount": 11,
+        "ReservationCount": 4,
+        "PersonCount": 13,
         "LockCount": null,
         "InSeason": true,
         "IsBlocked": false,
@@ -1722,9 +1708,23 @@
         "InSeason": true,
         "IsBlocked": false,
         "IsWalkin": false
+      },
+      "2027-04-09T00:00:00": {
+        "Date": "2027-04-09",
+        "IsAvailable": true,
+        "TotalAvailable": 76,
+        "TotalAvailableUnit": 79,
+        "MaxOccupancy": 78,
+        "UnitCount": 82,
+        "ReservationCount": 1,
+        "PersonCount": 2,
+        "LockCount": null,
+        "InSeason": true,
+        "IsBlocked": false,
+        "IsWalkin": false
       }
     },
     "TimebaseMaxHours": 0
   },
-  "fetchedAt": "2026-12-10T23:45:35.734Z"
+  "fetchedAt": "2026-12-11T00:01:11.393Z"
 }
