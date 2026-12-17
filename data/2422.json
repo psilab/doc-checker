@@ -130,12 +130,12 @@
       "2026-12-23T00:00:00": {
         "Date": "2026-12-23",
         "IsAvailable": true,
-        "TotalAvailable": 40,
-        "TotalAvailableUnit": 65,
+        "TotalAvailable": 42,
+        "TotalAvailableUnit": 66,
         "MaxOccupancy": 78,
         "UnitCount": 82,
-        "ReservationCount": 15,
-        "PersonCount": 38,
+        "ReservationCount": 14,
+        "PersonCount": 36,
         "LockCount": null,
         "InSeason": true,
         "IsBlocked": false,
@@ -1726,5 +1726,5 @@
     },
     "TimebaseMaxHours": 0
   },
-  "fetchedAt": "2026-12-17T20:15:31.566Z"
+  "fetchedAt": "2026-12-17T20:30:41.465Z"
 }
