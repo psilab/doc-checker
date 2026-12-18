@@ -35,12 +35,12 @@
       ]
     },
     "Restrictions": {
-      "FutureBookingStarts": "2026-11-27T00:00:00+13:00",
-      "FutureBookingEnds": "2028-06-18T00:00:00+12:00",
+      "FutureBookingStarts": "2026-11-28T00:00:00+13:00",
+      "FutureBookingEnds": "2028-06-19T00:00:00+12:00",
       "FutureBookingStartsId": 31,
       "FutureBookingEndsId": 1010,
-      "StrFutureBookingStartDate": "2026-11-27 00:00:00",
-      "StrFutureBookingEndDate": "2028-06-18 00:00:00"
+      "StrFutureBookingStartDate": "2026-11-28 00:00:00",
+      "StrFutureBookingEndDate": "2028-06-19 00:00:00"
     },
     "Dates": {
       "2026-12-18T00:00:00": {
@@ -117,7 +117,7 @@
         "Date": "2026-12-23",
         "IsAvailable": true,
         "TotalAvailable": 21,
-        "TotalAvailableUnit": 22,
+        "TotalAvailableUnit": 21,
         "MaxOccupancy": 23,
         "UnitCount": 23,
         "ReservationCount": 1,
@@ -1726,5 +1726,5 @@
     },
     "TimebaseMaxHours": 0
   },
-  "fetchedAt": "2026-12-18T10:45:52.377Z"
+  "fetchedAt": "2026-12-18T11:00:51.736Z"
 }
