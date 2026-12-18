@@ -1,12 +1,8 @@
 {
   "productId": 220233,
-  "maxCapacity": 290,
-  "fetchedAt": "2026-12-17T19:01:53.637Z",
+  "maxCapacity": 286,
+  "fetchedAt": "2026-12-18T04:32:40.404Z",
   "days": [
-    {
-      "date": "2026-12-17",
-      "capacity": 0
-    },
     {
       "date": "2026-12-18",
       "capacity": 0
@@ -17,15 +13,15 @@
     },
     {
       "date": "2026-12-20",
-      "capacity": 0
+      "capacity": 3
     },
     {
       "date": "2026-12-21",
-      "capacity": 0
+      "capacity": 1
     },
     {
       "date": "2026-12-22",
-      "capacity": 0
+      "capacity": 1
     },
     {
       "date": "2026-12-23",
@@ -33,7 +29,7 @@
     },
     {
       "date": "2026-12-24",
-      "capacity": 4
+      "capacity": 0
     },
     {
       "date": "2026-12-25",
@@ -149,11 +145,11 @@
     },
     {
       "date": "2027-01-22",
-      "capacity": 3
+      "capacity": 0
     },
     {
       "date": "2027-01-23",
-      "capacity": 3
+      "capacity": 0
     },
     {
       "date": "2027-01-24",
@@ -189,7 +185,7 @@
     },
     {
       "date": "2027-02-01",
-      "capacity": 94
+      "capacity": 90
     },
     {
       "date": "2027-02-02",
@@ -269,15 +265,15 @@
     },
     {
       "date": "2027-02-21",
-      "capacity": 160
+      "capacity": 156
     },
     {
       "date": "2027-02-22",
-      "capacity": 201
+      "capacity": 193
     },
     {
       "date": "2027-02-23",
-      "capacity": 237
+      "capacity": 229
     },
     {
       "date": "2027-02-24",
@@ -413,255 +409,255 @@
     },
     {
       "date": "2027-03-29",
-      "capacity": 210
+      "capacity": 120
     },
     {
       "date": "2027-03-30",
-      "capacity": 267
+      "capacity": 177
     },
     {
       "date": "2027-03-31",
-      "capacity": 285
+      "capacity": 195
     },
     {
       "date": "2027-04-01",
-      "capacity": 274
+      "capacity": 184
     },
     {
       "date": "2027-04-02",
-      "capacity": 173
+      "capacity": 83
     },
     {
       "date": "2027-04-03",
-      "capacity": 162
+      "capacity": 72
     },
     {
       "date": "2027-04-04",
-      "capacity": 284
+      "capacity": 194
     },
     {
       "date": "2027-04-05",
-      "capacity": 0
+      "capacity": -90
     },
     {
       "date": "2027-04-06",
-      "capacity": 290
+      "capacity": 200
     },
     {
       "date": "2027-04-07",
-      "capacity": 290
+      "capacity": 200
     },
     {
       "date": "2027-04-08",
-      "capacity": 290
+      "capacity": 200
     },
     {
       "date": "2027-04-09",
-      "capacity": 125
+      "capacity": 35
     },
     {
       "date": "2027-04-10",
-      "capacity": 113
+      "capacity": 23
     },
     {
       "date": "2027-04-11",
-      "capacity": 229
+      "capacity": 139
     },
     {
       "date": "2027-04-12",
-      "capacity": 270
+      "capacity": 180
     },
     {
       "date": "2027-04-13",
-      "capacity": 282
+      "capacity": 192
     },
     {
       "date": "2027-04-14",
-      "capacity": 286
+      "capacity": 196
     },
     {
       "date": "2027-04-15",
-      "capacity": 286
+      "capacity": 196
     },
     {
       "date": "2027-04-16",
-      "capacity": 265
+      "capacity": 175
     },
     {
       "date": "2027-04-17",
-      "capacity": 264
+      "capacity": 174
     },
     {
       "date": "2027-04-18",
-      "capacity": 281
+      "capacity": 191
     },
     {
       "date": "2027-04-19",
-      "capacity": 281
+      "capacity": 191
     },
     {
       "date": "2027-04-20",
-      "capacity": 290
+      "capacity": 200
     },
     {
       "date": "2027-04-21",
-      "capacity": 290
+      "capacity": 200
     },
     {
       "date": "2027-04-22",
-      "capacity": 290
+      "capacity": 200
     },
     {
       "date": "2027-04-23",
-      "capacity": 221
+      "capacity": 131
     },
     {
       "date": "2027-04-24",
-      "capacity": 206
+      "capacity": 116
     },
     {
       "date": "2027-04-25",
-      "capacity": 209
+      "capacity": 119
     },
     {
       "date": "2027-04-26",
-      "capacity": 286
+      "capacity": 196
     },
     {
       "date": "2027-04-27",
-      "capacity": 290
+      "capacity": 200
     },
     {
       "date": "2027-04-28",
-      "capacity": 290
+      "capacity": 200
     },
     {
       "date": "2027-04-29",
-      "capacity": 290
+      "capacity": 200
     },
     {
       "date": "2027-04-30",
-      "capacity": 290
+      "capacity": 200
     },
     {
       "date": "2027-05-01",
-      "capacity": 290
+      "capacity": 200
     },
     {
       "date": "2027-05-02",
-      "capacity": 290
+      "capacity": 200
     },
     {
       "date": "2027-05-03",
-      "capacity": 0
+      "capacity": -90
     },
     {
       "date": "2027-05-04",
-      "capacity": 290
+      "capacity": 200
     },
     {
       "date": "2027-05-05",
-      "capacity": 290
+      "capacity": 200
     },
     {
       "date": "2027-05-06",
-      "capacity": 290
+      "capacity": 200
     },
     {
       "date": "2027-05-07",
-      "capacity": 0
+      "capacity": -90
     },
     {
       "date": "2027-05-08",
-      "capacity": 0
+      "capacity": -90
     },
     {
       "date": "2027-05-09",
-      "capacity": 0
+      "capacity": -90
     },
     {
       "date": "2027-05-10",
-      "capacity": 290
+      "capacity": 200
     },
     {
       "date": "2027-05-11",
-      "capacity": 290
+      "capacity": 200
     },
     {
       "date": "2027-05-12",
-      "capacity": 290
+      "capacity": 200
     },
     {
       "date": "2027-05-13",
-      "capacity": 290
+      "capacity": 200
     },
     {
       "date": "2027-05-14",
-      "capacity": 290
+      "capacity": 200
     },
     {
       "date": "2027-05-15",
-      "capacity": 290
+      "capacity": 200
     },
     {
       "date": "2027-05-16",
-      "capacity": 290
+      "capacity": 200
     },
     {
       "date": "2027-05-17",
-      "capacity": 290
+      "capacity": 200
     },
     {
       "date": "2027-05-18",
-      "capacity": 290
+      "capacity": 200
     },
     {
       "date": "2027-05-19",
-      "capacity": 290
+      "capacity": 200
     },
     {
       "date": "2027-05-20",
-      "capacity": 290
+      "capacity": 200
     },
     {
       "date": "2027-05-21",
-      "capacity": 290
+      "capacity": 200
     },
     {
       "date": "2027-05-22",
-      "capacity": 290
+      "capacity": 200
     },
     {
       "date": "2027-05-23",
-      "capacity": 290
+      "capacity": 200
     },
     {
       "date": "2027-05-24",
-      "capacity": 290
+      "capacity": 200
     },
     {
       "date": "2027-05-25",
-      "capacity": 290
+      "capacity": 200
     },
     {
       "date": "2027-05-26",
-      "capacity": 290
+      "capacity": 200
     },
     {
       "date": "2027-05-27",
-      "capacity": 290
+      "capacity": 200
     },
     {
       "date": "2027-05-28",
-      "capacity": 290
+      "capacity": 200
     },
     {
       "date": "2027-05-29",
-      "capacity": 290
+      "capacity": 200
     },
     {
       "date": "2027-05-30",
-      "capacity": 290
+      "capacity": 200
     },
     {
       "date": "2027-05-31",
