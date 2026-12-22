@@ -59,13 +59,13 @@
       },
       "2026-12-23T00:00:00": {
         "Date": "2026-12-23",
-        "IsAvailable": true,
-        "TotalAvailable": 2,
+        "IsAvailable": false,
+        "TotalAvailable": 0,
         "TotalAvailableUnit": 47,
         "MaxOccupancy": 78,
         "UnitCount": 82,
-        "ReservationCount": 32,
-        "PersonCount": 76,
+        "ReservationCount": 33,
+        "PersonCount": 78,
         "LockCount": null,
         "InSeason": true,
         "IsBlocked": false,
@@ -75,7 +75,7 @@
         "Date": "2026-12-24",
         "IsAvailable": true,
         "TotalAvailable": 29,
-        "TotalAvailableUnit": 54,
+        "TotalAvailableUnit": 55,
         "MaxOccupancy": 78,
         "UnitCount": 82,
         "ReservationCount": 25,
@@ -89,7 +89,7 @@
         "Date": "2026-12-25",
         "IsAvailable": true,
         "TotalAvailable": 13,
-        "TotalAvailableUnit": 58,
+        "TotalAvailableUnit": 59,
         "MaxOccupancy": 78,
         "UnitCount": 82,
         "ReservationCount": 21,
@@ -270,13 +270,13 @@
       "2027-01-07T00:00:00": {
         "Date": "2027-01-07",
         "IsAvailable": true,
-        "TotalAvailable": 31,
-        "TotalAvailableUnit": 65,
+        "TotalAvailable": 27,
+        "TotalAvailableUnit": 64,
         "MaxOccupancy": 78,
         "UnitCount": 82,
         "ReservationCount": 15,
         "PersonCount": 47,
-        "LockCount": null,
+        "LockCount": 4,
         "InSeason": true,
         "IsBlocked": false,
         "IsWalkin": false
@@ -1082,13 +1082,13 @@
       "2027-03-06T00:00:00": {
         "Date": "2027-03-06",
         "IsAvailable": true,
-        "TotalAvailable": 30,
-        "TotalAvailableUnit": 68,
+        "TotalAvailable": 36,
+        "TotalAvailableUnit": 69,
         "MaxOccupancy": 78,
         "UnitCount": 82,
         "ReservationCount": 11,
         "PersonCount": 42,
-        "LockCount": 6,
+        "LockCount": null,
         "InSeason": true,
         "IsBlocked": false,
         "IsWalkin": false
@@ -1726,5 +1726,5 @@
     },
     "TimebaseMaxHours": 0
   },
-  "fetchedAt": "2026-12-22T08:00:58.630Z"
+  "fetchedAt": "2026-12-22T08:15:29.771Z"
 }
