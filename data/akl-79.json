@@ -1,12 +1,8 @@
 {
   "productId": 220233,
   "maxCapacity": 286,
-  "fetchedAt": "2026-12-23T20:47:25.850Z",
+  "fetchedAt": "2026-12-24T17:01:54.455Z",
   "days": [
-    {
-      "date": "2026-12-23",
-      "capacity": 0
-    },
     {
       "date": "2026-12-24",
       "capacity": 0
@@ -21,27 +17,27 @@
     },
     {
       "date": "2026-12-27",
-      "capacity": 2
+      "capacity": 0
     },
     {
       "date": "2026-12-28",
-      "capacity": 2
+      "capacity": 6
     },
     {
       "date": "2026-12-29",
-      "capacity": 0
+      "capacity": 6
     },
     {
       "date": "2026-12-30",
-      "capacity": 0
+      "capacity": 4
     },
     {
       "date": "2026-12-31",
-      "capacity": 0
+      "capacity": 8
     },
     {
       "date": "2027-01-01",
-      "capacity": 0
+      "capacity": 4
     },
     {
       "date": "2027-01-02",
@@ -49,7 +45,7 @@
     },
     {
       "date": "2027-01-03",
-      "capacity": 0
+      "capacity": 6
     },
     {
       "date": "2027-01-04",
@@ -121,7 +117,7 @@
     },
     {
       "date": "2027-01-21",
-      "capacity": 4
+      "capacity": 2
     },
     {
       "date": "2027-01-22",
@@ -165,19 +161,19 @@
     },
     {
       "date": "2027-02-01",
-      "capacity": 89
+      "capacity": 87
     },
     {
       "date": "2027-02-02",
-      "capacity": 129
+      "capacity": 127
     },
     {
       "date": "2027-02-03",
-      "capacity": 114
+      "capacity": 112
     },
     {
       "date": "2027-02-04",
-      "capacity": 71
+      "capacity": 69
     },
     {
       "date": "2027-02-05",
@@ -221,7 +217,7 @@
     },
     {
       "date": "2027-02-15",
-      "capacity": 251
+      "capacity": 249
     },
     {
       "date": "2027-02-16",
