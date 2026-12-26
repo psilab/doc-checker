@@ -1,7 +1,7 @@
 {
   "FacilityId": 2374,
-  "StartDate": "2026-12-25",
-  "EndDate": "2027-04-23",
+  "StartDate": "2026-12-26",
+  "EndDate": "2027-04-24",
   "Facility": {
     "FacilityId": 2374,
     "Name": "Cape Brett Hut",
@@ -43,20 +43,6 @@
       "StrFutureBookingEndDate": "2028-06-26 00:00:00"
     },
     "Dates": {
-      "2026-12-25T00:00:00": {
-        "Date": "2026-12-25",
-        "IsAvailable": true,
-        "TotalAvailable": 12,
-        "TotalAvailableUnit": 16,
-        "MaxOccupancy": 23,
-        "UnitCount": 23,
-        "ReservationCount": 7,
-        "PersonCount": 11,
-        "LockCount": null,
-        "InSeason": true,
-        "IsBlocked": false,
-        "IsWalkin": false
-      },
       "2026-12-26T00:00:00": {
         "Date": "2026-12-26",
         "IsAvailable": false,
@@ -1722,9 +1708,23 @@
         "InSeason": true,
         "IsBlocked": false,
         "IsWalkin": false
+      },
+      "2027-04-24T00:00:00": {
+        "Date": "2027-04-24",
+        "IsAvailable": true,
+        "TotalAvailable": 5,
+        "TotalAvailableUnit": 16,
+        "MaxOccupancy": 23,
+        "UnitCount": 23,
+        "ReservationCount": 7,
+        "PersonCount": 18,
+        "LockCount": null,
+        "InSeason": true,
+        "IsBlocked": false,
+        "IsWalkin": false
       }
     },
     "TimebaseMaxHours": 0
   },
-  "fetchedAt": "2026-12-25T23:55:23.995Z"
+  "fetchedAt": "2026-12-26T00:00:50.368Z"
 }
