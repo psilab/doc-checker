@@ -1,7 +1,7 @@
 {
   "FacilityId": 2422,
-  "StartDate": "2026-12-26",
-  "EndDate": "2027-04-24",
+  "StartDate": "2026-12-27",
+  "EndDate": "2027-04-25",
   "Facility": {
     "FacilityId": 2422,
     "Name": "Pinnacles Hut (Kauaeranga Kauri Trail) Coromandel",
@@ -43,20 +43,6 @@
       "StrFutureBookingEndDate": "2028-06-27 00:00:00"
     },
     "Dates": {
-      "2026-12-26T00:00:00": {
-        "Date": "2026-12-26",
-        "IsAvailable": true,
-        "TotalAvailable": 1,
-        "TotalAvailableUnit": 56,
-        "MaxOccupancy": 78,
-        "UnitCount": 82,
-        "ReservationCount": 24,
-        "PersonCount": 77,
-        "LockCount": null,
-        "InSeason": true,
-        "IsBlocked": false,
-        "IsWalkin": false
-      },
       "2026-12-27T00:00:00": {
         "Date": "2026-12-27",
         "IsAvailable": true,
@@ -215,7 +201,7 @@
         "Date": "2027-01-07",
         "IsAvailable": true,
         "TotalAvailable": 23,
-        "TotalAvailableUnit": 60,
+        "TotalAvailableUnit": 61,
         "MaxOccupancy": 78,
         "UnitCount": 82,
         "ReservationCount": 19,
@@ -1722,9 +1708,23 @@
         "InSeason": true,
         "IsBlocked": false,
         "IsWalkin": false
+      },
+      "2027-04-25T00:00:00": {
+        "Date": "2027-04-25",
+        "IsAvailable": true,
+        "TotalAvailable": 78,
+        "TotalAvailableUnit": 80,
+        "MaxOccupancy": 78,
+        "UnitCount": 82,
+        "ReservationCount": 0,
+        "PersonCount": 0,
+        "LockCount": null,
+        "InSeason": true,
+        "IsBlocked": false,
+        "IsWalkin": false
       }
     },
     "TimebaseMaxHours": 0
   },
-  "fetchedAt": "2026-12-26T23:45:40.750Z"
+  "fetchedAt": "2026-12-27T00:00:55.527Z"
 }

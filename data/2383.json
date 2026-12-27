@@ -1,7 +1,7 @@
 {
   "FacilityId": 2383,
-  "StartDate": "2026-12-26",
-  "EndDate": "2027-04-24",
+  "StartDate": "2026-12-27",
+  "EndDate": "2027-04-25",
   "Facility": {
     "FacilityId": 2383,
     "Name": "Crosbies Hut",
@@ -43,20 +43,6 @@
       "StrFutureBookingEndDate": "2028-06-27 00:00:00"
     },
     "Dates": {
-      "2026-12-26T00:00:00": {
-        "Date": "2026-12-26",
-        "IsAvailable": true,
-        "TotalAvailable": 1,
-        "TotalAvailableUnit": 7,
-        "MaxOccupancy": 10,
-        "UnitCount": 10,
-        "ReservationCount": 3,
-        "PersonCount": 9,
-        "LockCount": null,
-        "InSeason": true,
-        "IsBlocked": false,
-        "IsWalkin": false
-      },
       "2026-12-27T00:00:00": {
         "Date": "2026-12-27",
         "IsAvailable": false,
@@ -1722,9 +1708,23 @@
         "InSeason": true,
         "IsBlocked": false,
         "IsWalkin": false
+      },
+      "2027-04-25T00:00:00": {
+        "Date": "2027-04-25",
+        "IsAvailable": false,
+        "TotalAvailable": 0,
+        "TotalAvailableUnit": 8,
+        "MaxOccupancy": 10,
+        "UnitCount": 10,
+        "ReservationCount": 2,
+        "PersonCount": 10,
+        "LockCount": null,
+        "InSeason": true,
+        "IsBlocked": false,
+        "IsWalkin": false
       }
     },
     "TimebaseMaxHours": 0
   },
-  "fetchedAt": "2026-12-26T23:45:40.967Z"
+  "fetchedAt": "2026-12-27T00:00:58.877Z"
 }
