@@ -1,35 +1,19 @@
 {
   "productId": 220233,
   "maxCapacity": 286,
-  "fetchedAt": "2026-12-25T13:33:45.168Z",
+  "fetchedAt": "2026-12-29T10:28:50.641Z",
   "days": [
     {
-      "date": "2026-12-25",
-      "capacity": 0
-    },
-    {
-      "date": "2026-12-26",
-      "capacity": 0
-    },
-    {
-      "date": "2026-12-27",
-      "capacity": 0
-    },
-    {
-      "date": "2026-12-28",
-      "capacity": 1
-    },
-    {
       "date": "2026-12-29",
-      "capacity": 6
+      "capacity": 0
     },
     {
       "date": "2026-12-30",
-      "capacity": 5
+      "capacity": 0
     },
     {
       "date": "2026-12-31",
-      "capacity": 4
+      "capacity": 0
     },
     {
       "date": "2027-01-01",
@@ -101,27 +85,27 @@
     },
     {
       "date": "2027-01-18",
-      "capacity": 0
-    },
-    {
-      "date": "2027-01-19",
-      "capacity": 0
-    },
-    {
-      "date": "2027-01-20",
-      "capacity": 0
-    },
-    {
-      "date": "2027-01-21",
       "capacity": 2
     },
     {
+      "date": "2027-01-19",
+      "capacity": 2
+    },
+    {
+      "date": "2027-01-20",
+      "capacity": 12
+    },
+    {
+      "date": "2027-01-21",
+      "capacity": 8
+    },
+    {
       "date": "2027-01-22",
-      "capacity": 0
+      "capacity": 7
     },
     {
       "date": "2027-01-23",
-      "capacity": 0
+      "capacity": 5
     },
     {
       "date": "2027-01-24",
@@ -129,15 +113,15 @@
     },
     {
       "date": "2027-01-25",
-      "capacity": 0
+      "capacity": 2
     },
     {
       "date": "2027-01-26",
-      "capacity": 0
+      "capacity": 2
     },
     {
       "date": "2027-01-27",
-      "capacity": 0
+      "capacity": 2
     },
     {
       "date": "2027-01-28",
@@ -157,11 +141,11 @@
     },
     {
       "date": "2027-02-01",
-      "capacity": 87
+      "capacity": 85
     },
     {
       "date": "2027-02-02",
-      "capacity": 127
+      "capacity": 125
     },
     {
       "date": "2027-02-03",
@@ -481,15 +465,15 @@
     },
     {
       "date": "2027-04-23",
-      "capacity": 131
+      "capacity": 126
     },
     {
       "date": "2027-04-24",
-      "capacity": 114
+      "capacity": 109
     },
     {
       "date": "2027-04-25",
-      "capacity": 117
+      "capacity": 112
     },
     {
       "date": "2027-04-26",
