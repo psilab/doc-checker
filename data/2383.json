@@ -35,12 +35,12 @@
       ]
     },
     "Restrictions": {
-      "FutureBookingStarts": "2026-12-11T00:00:00+13:00",
-      "FutureBookingEnds": "2028-07-01T00:00:00+12:00",
+      "FutureBookingStarts": "2026-12-12T00:00:00+13:00",
+      "FutureBookingEnds": "2028-07-02T00:00:00+12:00",
       "FutureBookingStartsId": 31,
       "FutureBookingEndsId": 1010,
-      "StrFutureBookingStartDate": "2026-12-11 00:00:00",
-      "StrFutureBookingEndDate": "2028-07-01 00:00:00"
+      "StrFutureBookingStartDate": "2026-12-12 00:00:00",
+      "StrFutureBookingEndDate": "2028-07-02 00:00:00"
     },
     "Dates": {
       "2027-01-01T00:00:00": {
@@ -1726,5 +1726,5 @@
     },
     "TimebaseMaxHours": 0
   },
-  "fetchedAt": "2027-01-01T10:45:45.620Z"
+  "fetchedAt": "2027-01-01T11:00:46.577Z"
 }
