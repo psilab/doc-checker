@@ -59,13 +59,13 @@
       },
       "2027-01-02T00:00:00": {
         "Date": "2027-01-02",
-        "IsAvailable": false,
-        "TotalAvailable": 0,
-        "TotalAvailableUnit": 55,
+        "IsAvailable": true,
+        "TotalAvailable": 7,
+        "TotalAvailableUnit": 56,
         "MaxOccupancy": 78,
         "UnitCount": 82,
-        "ReservationCount": 25,
-        "PersonCount": 78,
+        "ReservationCount": 24,
+        "PersonCount": 71,
         "LockCount": null,
         "InSeason": true,
         "IsBlocked": false,
@@ -242,12 +242,12 @@
       "2027-01-15T00:00:00": {
         "Date": "2027-01-15",
         "IsAvailable": true,
-        "TotalAvailable": 31,
-        "TotalAvailableUnit": 63,
+        "TotalAvailable": 24,
+        "TotalAvailableUnit": 62,
         "MaxOccupancy": 78,
         "UnitCount": 82,
-        "ReservationCount": 17,
-        "PersonCount": 47,
+        "ReservationCount": 18,
+        "PersonCount": 54,
         "LockCount": null,
         "InSeason": true,
         "IsBlocked": false,
@@ -1726,5 +1726,5 @@
     },
     "TimebaseMaxHours": 0
   },
-  "fetchedAt": "2027-01-01T00:15:48.302Z"
+  "fetchedAt": "2027-01-01T00:30:36.809Z"
 }
